@@ -19,7 +19,7 @@ public class StatusBarManager {
     private Handler handler;
     private Runnable updater;
 
-    // ✅ 构造器（包含 WiFi 和 USB 图标）
+    //  构造器（包含 WiFi 和 USB 图标）
     public StatusBarManager(TextView tvDate, TextView tvTime, ImageView ivWifi, ImageView ivUsb) {
         this.tvDate = tvDate;
         this.tvTime = tvTime;
@@ -39,7 +39,7 @@ public class StatusBarManager {
         };
         handler.post(updater);
 
-        // ✅ 设置 WiFi 和 USB 图标可获取焦点
+        // 设置 WiFi 和 USB 图标可获取焦点
         setupFocusableIcons();
     }
 
@@ -62,7 +62,7 @@ public class StatusBarManager {
     }
 
     /**
-     * ✅ 设置 WiFi 和 USB 图标可获取焦点
+     * 设置 WiFi 和 USB 图标可获取焦点
      */
     private void setupFocusableIcons() {
         // WiFi 图标
@@ -70,7 +70,7 @@ public class StatusBarManager {
             ivWifi.setFocusable(true);
             ivWifi.setFocusableInTouchMode(true);
             ivWifi.setClickable(true);
-            // ✅ 设置焦点监听：缩放效果
+            //设置焦点监听：缩放效果
             ivWifi.setOnFocusChangeListener(new View.OnFocusChangeListener() {
                 @Override
                 public void onFocusChange(View v, boolean hasFocus) {
@@ -81,7 +81,7 @@ public class StatusBarManager {
                     }
                 }
             });
-            // ✅ WiFi 图标点击事件
+            // WiFi 图标点击事件
             ivWifi.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
@@ -101,7 +101,7 @@ public class StatusBarManager {
             ivUsb.setFocusable(true);
             ivUsb.setFocusableInTouchMode(true);
             ivUsb.setClickable(true);
-            // ✅ 设置焦点监听：缩放效果
+            // 设置焦点监听：缩放效果
             ivUsb.setOnFocusChangeListener(new View.OnFocusChangeListener() {
                 @Override
                 public void onFocusChange(View v, boolean hasFocus) {
@@ -112,7 +112,7 @@ public class StatusBarManager {
                     }
                 }
             });
-            // ✅ USB 图标点击事件
+            //USB 图标点击事件
             ivUsb.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
@@ -123,7 +123,7 @@ public class StatusBarManager {
     }
 
     /**
-     * ✅ 刷新状态栏显示（可外部调用更新图标状态）
+     *刷新状态栏显示（可外部调用更新图标状态）
      */
     public void refresh() {
         updateTimeAndDate();
