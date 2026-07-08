@@ -34,22 +34,22 @@
 ## 📁 项目结构
 app/src/main/
 ├── java/com/example/launcher/
-│ ├── MainActivity.java # 主界面
-│ ├── CenterFragment.java # 中间应用列表
-│ ├── BottomActionBarFragment.java # 底部功能栏
-│ ├── AllAppsFragment.java # 全部应用列表
-│ ├── AllAppsAdapter.java # 全部应用适配器
-│ ├── BannerAdapter.java # 主界面适配器
-│ ├── AppItem.java # 应用数据模型
-│ ├── StatusBarManager.java # 状态栏管理
-│ └── Util/
-│ ├── ReflectionUtil.java # 倒影工具
-│ └── ViewUtils.java # 视图工具
+│   ├── MainActivity.java              # 主界面
+│   ├── CenterFragment.java            # 中间应用列表
+│   ├── BottomActionBarFragment.java   # 底部功能栏
+│   ├── AllAppsFragment.java           # 全部应用列表
+│   ├── AllAppsAdapter.java            # 全部应用适配器
+│   ├── BannerAdapter.java             # 主界面适配器
+│   ├── AppItem.java                   # 应用数据模型
+│   ├── StatusBarManager.java          # 状态栏管理
+│   └── Util/
+│       ├── ReflectionUtil.java        # 倒影工具
+│       └── ViewUtils.java             # 视图工具
 ├── res/
-│ ├── layout/ # 布局文件
-│ ├── drawable/ # 图形资源
-│ └── values/ # 颜色/字符串
-└── AndroidManifest.xml # 清单文件
+│   ├── layout/                        # 布局文件
+│   ├── drawable/                      # 图形资源
+│   └── values/                        # 颜色/字符串
+└── AndroidManifest.xml                # 清单文件
 
 
 ##设置为默认 Launcher
