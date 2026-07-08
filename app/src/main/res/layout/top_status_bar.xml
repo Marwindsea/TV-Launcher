@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    android:background="#FF1565C0"
+    android:focusable="false"
+    android:focusableInTouchMode="false"
+    android:gravity="right|center"
+    android:paddingStart="30dp"
+    android:paddingEnd="30dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="5dp">
+
+        <!-- USB 图标 ✅ 放大到 32dp -->
+        <ImageView
+            android:id="@+id/iv_usb"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="5dp"
+            android:focusable="false"
+            android:src="@drawable/ic_usb_on"
+            android:scaleType="fitCenter"
+            android:rotation="270" />
+
+        <!-- WiFi 图标 ✅ 放大到 32dp -->
+        <ImageView
+            android:id="@+id/iv_wifi"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            android:focusable="false"
+            android:src="@drawable/ic_wifi_on"
+            android:scaleType="fitCenter" />
+
+        <!-- 日期 -->
+        <TextView
+            android:id="@+id/tv_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:focusable="false"
+            android:fontFamily="sans-serif-light"
+            android:text=""
+            android:textColor="#FFFFFFFF"
+            android:textSize="16sp" />
+
+        <!-- 时间 -->
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:fontFamily="sans-serif-medium"
+            android:text=""
+            android:textColor="#FFFFFFFF"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+
+</RelativeLayout>
